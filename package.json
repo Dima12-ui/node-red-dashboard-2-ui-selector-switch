@@ -1,6 +1,6 @@
 {
   "name": "node-red-dashboard-2-ui-selector-switch",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "A 3-position industrial selector switch (slide & rotary) with latching and feedback for Node-RED Dashboard 2.0",
   "main": "nodes/ui-selector-switch.js",
   "files": [
