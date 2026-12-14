@@ -1,0 +1,26 @@
+{
+  "ui-selector-switch": {
+    "label": {
+      "name": "Name",
+      "group": "Group",
+      "size": "Size",
+      "viewMode": "Display Mode",
+      "slide": "slide — linear slider",
+      "roto": "roto — rotary selector",
+      "title": "Title",
+      "topic": "Topic",
+      "inProperty": "Input Property",
+      "outProperty": "Output Property",
+      "labelClose": "Left (-1): Label",
+      "latchClose": "Latched",
+      "statusClose": "Left: Badge",
+      "ioClose": "Left: In / Out",
+      "statusStop": "Center (0): Badge",
+      "ioStop": "Center: In / Out",
+      "labelOpen": "Right (1): Label",
+      "latchOpen": "Latched",
+      "statusOpen": "Right: Badge",
+      "ioOpen": "Right: In / Out"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "ui-selector-switch": {
+    "label": {
+      "name": "Имя",
+      "group": "Группа",
+      "size": "Размер",
+      "viewMode": "Вид",
+      "slide": "slide — ползунковый",
+      "roto": "roto — поворотный",
+      "title": "Заголовок",
+      "topic": "Topic",
+      "inProperty": "Входное поле",
+      "outProperty": "Выходное поле",
+      "labelClose": "Лево (-1): метка",
+      "latchClose": "с фиксацией",
+      "statusClose": "Лево: плашка",
+      "ioClose": "Лево: вход/выход",
+      "statusStop": "Центр (0): плашка",
+      "ioStop": "Центр: вход/выход",
+      "labelOpen": "Право (1): метка",
+      "latchOpen": "с фиксацией",
+      "statusOpen": "Право: плашка",
+      "ioOpen": "Право: вход/выход"
+    }
+  }
+}
