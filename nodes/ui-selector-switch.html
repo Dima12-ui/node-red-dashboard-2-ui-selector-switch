@@ -1,0 +1,27 @@
+<script type="text/javascript">
+RED.nodes.registerType("ui-selector-switch",{category:"dashboard 2",color:"#2196F3",defaults:{name:{value:""},group:{type:"ui-group",required:true},order:{value:0},width:{value:0},height:{value:0},viewMode:{value:"slide"},title:{value:"Управление приводом"},topic:{value:""},inProperty:{value:"payload"},outProperty:{value:"payload"},labelClose:{value:"Закр (-1)"},statusClose:{value:"ЗАКРЫТИЕ"},colorClose:{value:"#FB8C00"},latchClose:{value:false},inValClose:{value:"-1"},outValClose:{value:"-1"},outTypeClose:{value:"num"},statusStop:{value:"СТОП"},colorStop:{value:"#1976D2"},inValStop:{value:"0"},outValStop:{value:"0"},outTypeStop:{value:"num"},labelOpen:{value:"Откр (1)"},statusOpen:{value:"ОТКРЫТИЕ"},colorOpen:{value:"#4CAF50"},latchOpen:{value:false},inValOpen:{value:"1"},outValOpen:{value:"1"},outTypeOpen:{value:"num"}},inputs:1,outputs:1,icon:"font-awesome/fa-sliders",label:function(){return this.name||this.title||"ui-selector-switch"},oneditprepare:function(){$("#node-input-size").elementSizer({width:"#node-input-width",height:"#node-input-height",group:"#node-input-group"});["Close","Stop","Open"].forEach(k=>$("#node-input-outVal"+k).typedInput({default:"num",types:["num","str","bool","json"],typeField:"#node-input-outType"+k}))}});
+</script>
+<script type="text/html" data-template-name="ui-selector-switch">
+<div class="form-row"><label for="node-input-name">Имя</label><input type="text" id="node-input-name"></div>
+<div class="form-row"><label for="node-input-group">Группа</label><input type="text" id="node-input-group"></div>
+<div class="form-row"><label>Размер</label><input type="hidden" id="node-input-width"><input type="hidden" id="node-input-height"><button class="editor-button" id="node-input-size"></button></div>
+<div class="form-row"><label for="node-input-viewMode">Вид</label><select id="node-input-viewMode" style="width:70%;"><option value="slide">slide — ползунковый</option><option value="roto">roto — поворотный</option></select></div><div class="form-row"><label for="node-input-title">Заголовок</label><input type="text" id="node-input-title"></div>
+<div class="form-row"><label for="node-input-topic">Topic</label><input type="text" id="node-input-topic"></div>
+<div class="form-row"><label for="node-input-inProperty">Входное поле</label>msg. <input type="text" id="node-input-inProperty" style="width:60%;"></div>
+<div class="form-row"><label for="node-input-outProperty">Выходное поле</label>msg. <input type="text" id="node-input-outProperty" style="width:60%;"></div><hr>
+<div class="form-row"><label for="node-input-labelClose">Лево (-1): метка</label><input type="text" id="node-input-labelClose" style="width:45%;"> <label style="width:auto;margin-left:8px;"><input type="checkbox" id="node-input-latchClose" style="width:auto;margin-top:0;"> с фиксацией</label></div>
+<div class="form-row"><label for="node-input-statusClose">Лево: плашка</label><input type="text" id="node-input-statusClose" style="width:55%;"> <input type="color" id="node-input-colorClose" style="width:12%;height:34px;padding:2px;vertical-align:middle;"></div>
+<div class="form-row"><label>Лево: вход/выход</label><input type="text" id="node-input-inValClose" style="width:22%;"> → <input type="text" id="node-input-outValClose" style="width:40%;"><input type="hidden" id="node-input-outTypeClose"></div><hr>
+<div class="form-row"><label for="node-input-statusStop">Центр (0): плашка</label><input type="text" id="node-input-statusStop" style="width:55%;"> <input type="color" id="node-input-colorStop" style="width:12%;height:34px;padding:2px;vertical-align:middle;"></div>
+<div class="form-row"><label>Центр: вход/выход</label><input type="text" id="node-input-inValStop" style="width:22%;"> → <input type="text" id="node-input-outValStop" style="width:40%;"><input type="hidden" id="node-input-outTypeStop"></div><hr>
+<div class="form-row"><label for="node-input-labelOpen">Право (1): метка</label><input type="text" id="node-input-labelOpen" style="width:45%;"> <label style="width:auto;margin-left:8px;"><input type="checkbox" id="node-input-latchOpen" style="width:auto;margin-top:0;"> с фиксацией</label></div>
+<div class="form-row"><label for="node-input-statusOpen">Право: плашка</label><input type="text" id="node-input-statusOpen" style="width:55%;"> <input type="color" id="node-input-colorOpen" style="width:12%;height:34px;padding:2px;vertical-align:middle;"></div>
+<div class="form-row"><label>Право: вход/выход</label><input type="text" id="node-input-inValOpen" style="width:22%;"> → <input type="text" id="node-input-outValOpen" style="width:40%;"><input type="hidden" id="node-input-outTypeOpen"></div>
+</script>
+<script type="text/html" data-help-name="ui-selector-switch">
+<p>A 3-position selector switch widget (slide or rotary) with independent latching and input feedback for Node-RED Dashboard 2.0.</p>
+<h3>Inputs</h3>
+<dl class="message-properties"><dt>payload <span class="property-type">number | string</span></dt><dd>Synchronizes the switch position without re-emitting an output message.</dd></dl>
+<h3>Outputs</h3>
+<dl class="message-properties"><dt>payload <span class="property-type">number | string | boolean | object</span></dt><dd>Emits the configured value for Left (-1), Center (0), or Right (1) states.</dd></dl>
+</script>

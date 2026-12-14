@@ -1,0 +1,48 @@
+{
+  "name": "node-red-dashboard-2-ui-selector-switch",
+  "version": "1.0.0",
+  "description": "A 3-position industrial selector switch (slide & rotary) with latching and feedback for Node-RED Dashboard 2.0",
+  "main": "nodes/ui-selector-switch.js",
+  "files": [
+    "nodes",
+    "resources"
+  ],
+  "scripts": {
+    "build": "vite build"
+  },
+  "keywords": [
+    "node-red",
+    "node-red-dashboard-2",
+    "dashboard",
+    "switch",
+    "selector",
+    "rotary",
+    "slider"
+  ],
+  "author": "Dima12-ui",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dima12-ui/node-red-dashboard-2-ui-selector-switch.git"
+  },
+  "node-red": {
+    "version": ">=3.0.0",
+    "nodes": {
+      "ui-selector-switch": "nodes/ui-selector-switch.js"
+    }
+  },
+  "node-red-dashboard-2": {
+    "version": ">=1.0.0",
+    "widgets": {
+      "ui-selector-switch": {
+        "output": "ui-selector-switch.umd.js",
+        "component": "UISelectorSwitch"
+      }
+    }
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.2.0",
+    "vite-plugin-css-injected-by-js": "^3.5.1"
+  }
+}
