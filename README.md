@@ -6,7 +6,7 @@ A 3-position industrial selector switch widget (**slide** & **roto** modes) with
 
 ## Examples / Примеры отображения
 
-![Selector Switch Examples](https://raw.github.usercontent.com/Dima12-ui/node-red-dashboard-2-ui-selector-switch/main/examples.png)
+![Selector Switch Examples](https://cdn.jsdelivr.net/gh/Dima12-ui/node-red-dashboard-2-ui-selector-switch@main/examples.png)
 
 ## Installation / Установка
 
